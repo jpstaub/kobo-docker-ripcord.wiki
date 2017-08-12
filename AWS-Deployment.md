@@ -1,7 +1,17 @@
-Amazon Web Services (AWS) allows for off-site deployment of KoBo Toolbox. For the purposes of the discussion to follow, off-site means that the hardware associated with deployment is not physically co-located at the authority controlling the instance. Access to the deployment is via remote connection with applications like [PuTTY](http://www.putty.org/). 
+# AWS Deployment
 
+## Purpose
+Amazon Web Services (AWS) allows for off-site deployment of KoBo Toolbox. For the purposes of the discussion to follow, off-site means that the hardware associated with deployment is not physically co-located at the authority controlling the instance. Access to the deployment is via remote connection with applications like [PuTTY](http://www.putty.org/).
+
+## AWS EC2 Description
+Amazon Elastic Compute Cloud (Amazon EC2) is a web service that provides secure, resizable compute capacity in the cloud. It is designed to make web-scale cloud computing easier for developers.
+
+Amazon EC2’s simple web service interface allows you to obtain and configure capacity with minimal friction. It provides you with complete control of your computing resources and lets you run on Amazon’s proven computing environment. Amazon EC2 reduces the time required to obtain and boot new server instances to minutes, allowing you to quickly scale capacity, both up and down, as your computing requirements change. Amazon EC2 changes the economics of computing by allowing you to pay only for capacity that you actually use. Amazon EC2 provides developers the tools to build failure resilient applications and isolate them from common failure scenarios. 
+
+## Getting Started
 [**Click here**]() to get started on deploying KoBo Toolbox to AWS.
 
+## FAQ
 **FAQ1**: Does AWS cost money?
 
   **A1**: Yes. AWS costs money. 
@@ -26,7 +36,6 @@ Amazon Web Services (AWS) allows for off-site deployment of KoBo Toolbox. For th
           and even months for novices in the categories of networking and virtualization. 
 
 **FAQ5**: Why is time to deploy KoBo to AWS much shorter for non-IT professionals?
+
   **A5**: AWS abstracts away the network and hardware related difficulties that must be overcome before a successful
           deployment of KoBo Toolbox is made. 
-
-[**Click here**]() to get started on deploying KoBo Toolbox to AWS. 
