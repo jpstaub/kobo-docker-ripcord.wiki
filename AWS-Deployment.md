@@ -1,5 +1,7 @@
 Amazon Web Services (AWS) allows for off-site deployment of KoBo Toolbox. For the purposes of the discussion to follow, off-site means that the hardware associated with deployment is not physically co-located at the authority controlling the instance. Access to the deployment is via remote connection with applications like [PuTTY](http://www.putty.org/). 
 
+[**Click here**]() to get started on deploying KoBo Toolbox to AWS.
+
 **FAQ1**: Does AWS cost money?
 
   **A1**: Yes. AWS costs money. 
@@ -27,6 +29,4 @@ Amazon Web Services (AWS) allows for off-site deployment of KoBo Toolbox. For th
   **A5**: AWS abstracts away the network and hardware related difficulties that must be overcome before a successful
           deployment of KoBo Toolbox is made. 
 
-[**Click here**]() to get started on deploying KoBo Toolbox to AWS.
-
-[**Click here**](https://github.com/jpstaub/kobo-docker-ripcord) to get started on deploying KoBo Toolbox to on-site hardware.  
+[**Click here**]() to get started on deploying KoBo Toolbox to AWS. 
