@@ -1,0 +1,1 @@
+This page documents how to deploy KoBo Toolbox off-site on Amazon Web Services (AWS). 
