@@ -6,5 +6,5 @@ Welcome to the kobo-docker-ripcord wiki! This is a repository of deployment and 
 
 [Amazon Web Services Deployment](https://github.com/jpstaub/kobo-docker-ripcord/wiki/AWS-Deployment) -- Recommended for those **not** in full control of their development environment or new to networking and virtualization.
 
-[KoBo Toolbox New Accounts Lockdown]()
+[KoBo Toolbox New Accounts Lockdown]() -- Disable new accounts creation so the general public is unable to use your KoBo Toolbox instance.
   
