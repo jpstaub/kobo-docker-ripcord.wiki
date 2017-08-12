@@ -35,4 +35,4 @@ For a `production system` with tens (and hundreds) of users, minimum recommended
 [Getting Started with Amazon EC2 Linux Instances](http://docs.aws.amazon.com/AWSEC2/latest/UserGuide/EC2_GetStarted.html)
 
 ## Deploy KoBo Toolbox using kobo-docker-ripcord
-[kobo-docker-ripcord](
+[kobo-docker-ripcord](https://github.com/jpstaub/kobo-docker-ripcord)
