@@ -1,6 +1,6 @@
 ## KoBo Toolbox by Ripcord Engineering 
 
-Welcome to the kobo-docker-ripcord wiki! This is a repository of deployment and implementation information related to KoBo Toolbox. 
+Welcome to the kobo-docker-ripcord wiki! This is a repository of deployment and implementation information related to KoBo Toolbox using the methods described below. 
 
 [On-site Deployment](https://github.com/jpstaub/kobo-docker-ripcord) -- Recommended for those in full control of their development environment.
 
