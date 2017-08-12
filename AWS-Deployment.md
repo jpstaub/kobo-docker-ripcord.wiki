@@ -1,7 +1,7 @@
 # AWS Deployment
 
 ## Purpose
-Amazon Web Services (AWS) allows for off-site deployment of KoBo Toolbox. For the purposes of the discussion to follow, off-site means that the hardware associated with deployment is not physically co-located at the authority controlling the instance. Access to the deployment is via remote connection with applications like [PuTTY](http://www.putty.org/).
+Amazon Web Services (AWS) allows for off-site deployment of KoBo Toolbox. For the purposes of the discussion to follow, off-site means that the hardware associated with deployment is not physically co-located at the authority controlling the instance. Access to the KoBo Toolbox server for configuration and maintenance is via remote connection with applications like [PuTTY](http://www.putty.org/).
 
 ## AWS EC2 Description
 Amazon Elastic Compute Cloud (Amazon EC2) is a web service that provides secure, resizable compute capacity in the cloud. It is designed to make web-scale cloud computing easier for developers.
