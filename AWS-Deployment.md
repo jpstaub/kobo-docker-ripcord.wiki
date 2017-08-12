@@ -38,4 +38,5 @@ Amazon EC2’s simple web service interface allows you to obtain and configure c
 **FAQ5**: Why is time to deploy KoBo to AWS much shorter for non-IT professionals?
 
   **A5**: AWS abstracts away the network and hardware related difficulties that must be overcome before a successful
-          deployment of KoBo Toolbox is made. 
+          deployment of KoBo Toolbox is made. It also makes it easier for others to support the deployment because the
+          hardware and network layers follow AWS standards. 
