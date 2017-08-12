@@ -1,0 +1,1 @@
+These instructions cover how to lock down new accounts creation so that the general public cannot register a KoBo account and use the instance for their own purposes. 
